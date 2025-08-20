@@ -1,0 +1,30 @@
+{
+  "name": "supabase",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "supabase",
+    "database"
+  ],
+  "homepage": "https://github.com/sajibhub/supabase#readme",
+  "bugs": {
+    "url": "https://github.com/sajibhub/supabase/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/sajibhub/supabase.git"
+  },
+  "license": "ISC",
+  "author": "Mohammad Sajib <mohammadsajib996@gmail.com> (https://github.com/sajibhub)",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.44.4",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.19.2"
+  }
+}
